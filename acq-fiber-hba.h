@@ -52,7 +52,7 @@
 /* single arg class_create appears to have been back-ported to 5.14 
 #if LINUX_VERSION_CODE >= KERNEL_VERSION(5,17,0)
 */
-#if LINUX_VERSION_CODE >= KERNEL_VERSION(5,14,0)
+#if LINUX_VERSION_CODE >= KERNEL_VERSION(6,2,0)
 #define CLASS_CREATE(name) class_create(name)
 #else
 #define CLASS_CREATE(name) class_create(THIS_MODULE, name)
